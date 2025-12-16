@@ -1,1 +1,1 @@
-# Legal_assistant_agent
+# ai-legal-assistant-crewai
